@@ -1,6 +1,42 @@
 # Intelligent early warning system
 
-<img src= "./assets/image.jpeg"  alt= "image" width="100%" height="500">
+
+
+<div align="center">
+    <img src= "./assets/images/image.jpeg"  alt= "image" width="300" height="300">
+    <img src="./assets/gif/1.gif" alt="gif" height="300" width= "300">
+    <img src="./assets//gif/2.gif" alt="gif" height="300" width= "300">
+</div>
+
+
+<br>
+<hr> 
+<br>
+
+> Project Structure
+```txt
+.
+├── assets # Images - GIF - etc
+│   └── image.jpeg
+│
+├── data # Data
+│   ├── README.md
+│   └── sepsis_icu_synthetic.csv
+│
+├── docs # Proposal - Docs - Project Plan - etc
+│   └── 'Project Proposal.pdf'
+│
+├── model # Notebooks and py files for the models
+│   ├── main.ipynb
+│   └── README.md
+│
+├── README.md # Documentation
+└── requirements.txt # dependencies
+```
+
+<br>
+<hr> 
+<br>
 
 > setup
 
