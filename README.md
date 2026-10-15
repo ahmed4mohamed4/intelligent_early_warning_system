@@ -1,5 +1,7 @@
 # Intelligent early warning system
 
+<img src= "./assets/image.jpeg"  alt= "image" width="100%" height="500">
+
 > setup
 
 1. Clone the repository and open its folder. 
