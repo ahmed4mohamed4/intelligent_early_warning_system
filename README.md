@@ -4,7 +4,6 @@
 
 <div align="center">
     <img src= "./assets/images/image.jpeg"  alt= "image" width="300" height="300">
-    <img src="./assets/gif/1.gif" alt="gif" height="300" width= "300">
     <img src="./assets//gif/2.gif" alt="gif" height="300" width= "300">
 </div>
 
