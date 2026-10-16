@@ -24,6 +24,7 @@
 ├── model # Notebooks and py files for the models
 │
 ├── README.md # Documentation
+│
 └── requirements.txt # dependencies
 ```
 
