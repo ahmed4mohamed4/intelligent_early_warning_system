@@ -16,18 +16,12 @@
 ```txt
 .
 ├── assets # Images - GIF - etc
-│   └── image.jpeg
-│
+│   
 ├── data # Data
-│   ├── README.md
-│   └── sepsis_icu_synthetic.csv
 │
 ├── docs # Proposal - Docs - Project Plan - etc
-│   └── 'Project Proposal.pdf'
 │
 ├── model # Notebooks and py files for the models
-│   ├── main.ipynb
-│   └── README.md
 │
 ├── README.md # Documentation
 └── requirements.txt # dependencies
