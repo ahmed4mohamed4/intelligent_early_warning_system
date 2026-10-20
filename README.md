@@ -1,23 +1,4 @@
-
-<div align="center" style="background-color:#11001C; color:#FEE100; padding:20px; border-radius:15px;">
-
-<h2>Intelligent Early Warning System</h2>
-
-<p style="color:white;">This was created with the help of</p>
-
-<p>
-<a href="https://github.com/ahmed4mohamed4">Ahmed Mohamed</a><br>
-<a href="https://github.com/ahmedh0ssam-ml">Ahmed Hossam</a><br>
-<a href="https://github.com/rofaida-badawy">Rofaida Badawy</a><br>
-<a href="https://github.com/Sarahfouda115">Sara Fouda</a><br>
-<a href="https://github.com/Sara-e1sayed">Sara Elsayed</a>
-</p>
-
-</div>
-
-
-
-<!-- <div align="center">
+<div align="center">
 
 # Intelligent Early Warning System
 
@@ -29,7 +10,7 @@
 [Sara Fouda](https://github.com/Sarahfouda115) ·
 [Sara Elsayed](https://github.com/Sara-e1sayed)
 
-</div> -->
+</div>
 
 
 
