@@ -1,4 +1,4 @@
-<div style="text-align:center; border-radius:15px; padding:15px; color:white; margin:0; font-family: 'Orbitron', sans-serif; background: #2E0249; background: #11001C; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3); overflow:hidden; margin-bottom: 1em;">
+<!-- <div style="text-align:center; border-radius:15px; padding:15px; color:white; margin:0; font-family: 'Orbitron', sans-serif; background: #2E0249; background: #11001C; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3); overflow:hidden; margin-bottom: 1em;">
 
 <div style="font-size:150%; color:#FEE100">
     <b>Intelligent early warning system</b>
@@ -15,7 +15,23 @@
     <p><a href= "https://github.com/Sara-e1sayed">Sara Elsayed</a></p>
 </div>
 
+</div> -->
+
+
+<div align="center">
+
+# Intelligent Early Warning System
+
+**Created with the help of**
+
+[Ahmed Mohamed](https://github.com/ahmed4mohamed4) ·
+[Ahmed Hossam](https://github.com/ahmedh0ssam-ml) ·
+[Rofaida Badawy](https://github.com/rofaida-badawy) ·
+[Sara Fouda](https://github.com/Sarahfouda115) ·
+[Sara Elsayed](https://github.com/Sara-e1sayed)
+
 </div>
+
 
 
 <div align="center">
