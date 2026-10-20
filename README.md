@@ -1,5 +1,21 @@
-# Intelligent early warning system
+<div style="text-align:center; border-radius:15px; padding:15px; color:white; margin:0; font-family: 'Orbitron', sans-serif; background: #2E0249; background: #11001C; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3); overflow:hidden; margin-bottom: 1em;">
 
+<div style="font-size:150%; color:#FEE100">
+    <b>Intelligent early warning system</b>
+</div>
+
+<div>
+    This was created with the help of
+    <br>
+    <br>
+    <p><a href= "https://github.com/ahmed4mohamed4">Ahmed Mohamed</a></p>
+    <p><a href= "https://github.com/ahmedh0ssam-ml">Ahmed Hossam</a></p>
+    <p><a href= "https://github.com/rofaida-badawy">Rofaida Badawy</a></p>
+    <p><a href= "https://github.com/Sarahfouda115">Sara Fouda</a></p>
+    <p><a href= "https://github.com/Sara-e1sayed">Sara Elsayed</a></p>
+</div>
+
+</div>
 
 
 <div align="center">
