@@ -33,7 +33,7 @@
 │
 ├── docs # Proposal - Docs - Project Plan - etc
 │
-├── model # Notebooks and py files for the models
+├── notebooks # Notebooks and py files for the models and work on the data
 │
 ├── README.md # Documentation
 │
