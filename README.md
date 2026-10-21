@@ -8,7 +8,8 @@
 [Ahmed Hossam](https://github.com/ahmedh0ssam-ml) ·
 [Rofaida Badawy](https://github.com/rofaida-badawy) ·
 [Sara Fouda](https://github.com/Sarahfouda115) ·
-[Sara Elsayed](https://github.com/Sara-e1sayed) · Kareem Hesham
+[Sara Elsayed](https://github.com/Sara-e1sayed) ·
+[Kareem Hesham](https://github.com/kareemhas16-sketch)
 
 </div>
 
