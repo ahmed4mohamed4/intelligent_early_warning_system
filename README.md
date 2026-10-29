@@ -44,6 +44,7 @@
 ├── docs # Proposal - Docs - Project Plan - etc
 │   ├── project_planning_and_management
 │   │   ├── KPIs.pdf
+│   │   ├── Project_Plan_AI_Emergency_Decision_Support_System.pdf
 │   │   ├── proposal.pdf
 │   │   ├── Risk_Assessment_and_Mitigation_Plan.pdf
 │   │   └── Task_Assignment_and_Roles.pdf
