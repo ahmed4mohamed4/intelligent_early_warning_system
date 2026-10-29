@@ -26,19 +26,41 @@
 <br>
 
 > Project Structure
+
 ```txt
 .
 ├── assets # Images - GIF - etc
-│   
+│   ├── gif
+│   │   ├── 1.gif
+│   │   ├── 2.gif
+│   │   └── 3.gif
+│   └── images
+│       └── image.jpeg
+│
 ├── data # Data
+│   ├── README.md
+│   └── sepsis_icu_synthetic.csv
 │
 ├── docs # Proposal - Docs - Project Plan - etc
+│   ├── project_planning_and_management
+│   │   ├── KPIs.pdf
+│   │   ├── proposal.pdf
+│   │   ├── Risk_Assessment_and_Mitigation_Plan.pdf
+│   │   └── Task_Assignment_and_Roles.pdf
+│   │
+│   └── requirements_gathering
+│       ├── Functional_Requirements.pdf
+│       ├── Non_Functional_Requirements.pdf
+│       ├── Stakeholder_Analysis.pdf
+│       └── User_Stories_and_Use_Cases.pdf
 │
 ├── notebooks # Notebooks for the models and work on the data
+│   ├── data_understanding.ipynb
+│   └── README.md
 │
-├── README.md # Documentation
-│
-└── requirements.txt # dependencies
+├── README.md
+└── requirements.txt
+
 ```
 
 <br>
