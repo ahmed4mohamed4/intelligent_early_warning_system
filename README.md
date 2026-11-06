@@ -5,11 +5,11 @@
 **Created with the help of**
 
 [Ahmed Mohamed](https://github.com/ahmed4mohamed4) ·
+[Sara Elsayed](https://github.com/Sara-e1sayed) ·
 [Ahmed Hossam](https://github.com/ahmedh0ssam-ml) ·
 [Rofaida Badawy](https://github.com/rofaida-badawy) ·
 [Sara Fouda](https://github.com/Sarahfouda115) ·
-[Sara Elsayed](https://github.com/Sara-e1sayed) ·
-[Kareem Hesham](https://github.com/kareemhas16-sketch)
+[Kareem Hesham](https://github.com/kareemhas16-sketch) 
 
 </div>
 
@@ -27,21 +27,18 @@
 
 > Project Structure
 
+
 ```txt
 .
 ├── assets # Images - GIF - etc
-│   ├── gif
-│   │   ├── 1.gif
-│   │   ├── 2.gif
-│   │   └── 3.gif
-│   └── images
-│       └── image.jpeg
 │
-├── data # Data
-│   ├── README.md
-│   └── sepsis_icu_synthetic.csv
+├── data
+│   └── README.md
 │
-├── docs # Proposal - Docs - Project Plan - etc
+├── deployment
+│   └── index.html
+│
+├── docs # Docs - Project Plan - KPIs - etc
 │   ├── project_planning_and_management
 │   │   ├── KPIs.pdf
 │   │   ├── Project_Plan_AI_Emergency_Decision_Support_System.pdf
@@ -55,12 +52,18 @@
 │       ├── Stakeholder_Analysis.pdf
 │       └── User_Stories_and_Use_Cases.pdf
 │
-├── notebooks # Notebooks for the models and work on the data
-│   ├── data_understanding.ipynb
-│   └── README.md
+├── LICENSE # All rights reserved to the team members
+│
+├── models
+│   └── main.py
+│
+├── notebooks
+│   └── main.ipynb
 │
 ├── README.md
+│
 └── requirements.txt
+
 
 ```
 
