@@ -1,6 +1,32 @@
 # env
 .venv
+
 # config & setting
 .vscode
-# Docs
+
+# PDFs
 PDFs
+
+# Data (local only)
+data/*
+!data/.gitkeep
+!data/README.md
+
+
+# Trained Models
+
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.safetensors
+*.ckpt
+
+# Model checkpoints
+**/checkpoints/
+**/checkpoint/
