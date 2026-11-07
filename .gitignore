@@ -30,3 +30,9 @@ data/*
 # Model checkpoints
 **/checkpoints/
 **/checkpoint/
+
+
+
+
+__pycache__
+
