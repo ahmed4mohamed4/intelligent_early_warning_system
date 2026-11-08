@@ -52,6 +52,7 @@ def get_cat_and_num_cols (df : pd.DataFrame) -> dict:
 
 
 def display_head (df : pd.DataFrame, for_row : int = 5) -> None:
+    print ("Show head rows:")
     no_of_cols = df.shape [1]
     cols = df.columns.to_list ()
     j = for_row
@@ -61,37 +62,18 @@ def display_head (df : pd.DataFrame, for_row : int = 5) -> None:
         i = j
         j += for_row
 
-
-def understanding (path : str) -> None:
-    df = read_data (path= path)
-
-    print ('Shape:', df.shape)
-    print_separator ()
-
-    display_head (df)
-    print_separator ()
-
-    display (df.info ()) #type:ignore
-    print_separator ()
-
-    display (df.describe ()) #type:ignore
-    print_separator ()
-
-    cols = get_cat_and_num_cols (df)
-    print ("Numerical columns:", cols ['num'])
-    print ("Categorical columns:", cols ['cat'])
-    print_separator ()
-
-    for col in df.columns:
-        print ('Name:', col)
-        print ('No.of unique columns =', len (df [col].unique ()))
-        print ('First 20 unique values:', df [col].unique ().tolist ()[:20])
-        print ('\n', '-' * 50, '\n')
-
-    print_separator ()
-
+def display_describe (df : pd.DataFrame, for_row : int = 10) -> None:
+    no_of_cols = df.shape [1]
+    cols = df.columns.to_list ()
+    j = for_row
+    i = 0
+    while j <= no_of_cols:
+        display (df [cols [i : j]].describe ()) #type:ignore
+        i = j
+        j += for_row
 
 def display_nan_cols (df : pd.DataFrame) -> None:
+    print ('Nulls:')
     nan_cols = df.isna ().sum ()
     percentage = (nan_cols / len (df) * 100).round (2)
 
@@ -104,3 +86,40 @@ def display_nan_cols (df : pd.DataFrame) -> None:
     missing = missing.sort_values ("missing", ascending= False)
 
     display (missing) #type:ignore
+
+def understanding (path : str) -> None:
+    print ('Reading the data...\n')
+
+    df = read_data (path= path)
+    print (f'Data at "{path}" is loaded ✅')
+    print_separator ()
+
+    print ('Shape:', df.shape)
+    print_separator ()
+
+    display_head (df)
+    print_separator ()
+
+    display (df.info ()) #type:ignore
+    print_separator ()
+
+    display_describe (df, 10)
+    print_separator ()
+
+    cols = get_cat_and_num_cols (df)
+    print ("Numerical columns:", cols ['num'])
+    print ("Categorical columns:", cols ['cat'])
+    print_separator ()
+
+    NO_OF_VALUES = 10
+    print (f"Show number of unique values and first {NO_OF_VALUES} value:")
+    for col in df.columns:
+        print ('Name:', col)
+        print ('No.of unique columns =', len (df [col].unique ()))
+        print (f'First {NO_OF_VALUES} unique values:', df [col].unique ().tolist ()[:NO_OF_VALUES])
+        print ('\n', '-' * 50, '\n')
+
+    print_separator ()
+
+    display_nan_cols (df)
+
