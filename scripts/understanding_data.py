@@ -6,6 +6,10 @@ Scrips to read and understand the data
 
 # Importing
 import pandas as pd
+pd.options.display.float_format = '{:.2f}'.format
+
+def print_separator ():
+    print ('\n', '=' * 50, '\n')
 
 
 def read_data (path: str) -> pd.DataFrame:
@@ -56,6 +60,35 @@ def display_head (df : pd.DataFrame, for_row : int = 5) -> None:
         display (df [cols [i : j]].head ()) #type:ignore
         i = j
         j += for_row
+
+
+def understanding (path : str) -> None:
+    df = read_data (path= path)
+
+    print ('Shape:', df.shape)
+    print_separator ()
+
+    display_head (df)
+    print_separator ()
+
+    display (df.info ()) #type:ignore
+    print_separator ()
+
+    display (df.describe ()) #type:ignore
+    print_separator ()
+
+    cols = get_cat_and_num_cols (df)
+    print ("Numerical columns:", cols ['num'])
+    print ("Categorical columns:", cols ['cat'])
+    print_separator ()
+
+    for col in df.columns:
+        print ('Name:', col)
+        print ('No.of unique columns =', len (df [col].unique ()))
+        print ('First 20 unique values:', df [col].unique ().tolist ()[:20])
+        print ('\n', '-' * 50, '\n')
+
+    print_separator ()
 
 
 def display_nan_cols (df : pd.DataFrame) -> None:
