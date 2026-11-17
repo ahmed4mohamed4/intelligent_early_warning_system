@@ -67,7 +67,7 @@ def show_some_unique_values (df : pd.DataFrame, n : int = 4):
         print ('No.of unique values:', df [col].nunique ())
         print (f'First {n} unique values:', df [col].unique ().tolist () [:n])
         print ('-' * 30, '\n')
-
+ 
 
 def calc_lower_upper_bound (
         df : pd.DataFrame, col : str,
