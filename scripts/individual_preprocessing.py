@@ -6,13 +6,6 @@ Scrips has some func for individual preprocessing on data files
 import pandas as pd
 
 
-
-def print_separator ():
-    """
-    Just print separator
-    """
-    print ('\n', '=' * 50, '\n')
-
 def read_data (path: str, n_rows : int) -> pd.DataFrame:
     """
     Read a CSV file into a DataFrame
@@ -36,8 +29,6 @@ def read_data (path: str, n_rows : int) -> pd.DataFrame:
     except Exception as e:
         print (f"Unexpected error while reading {path}: {e}")
         raise
-
-
 
 
 def is_duplicated (df : pd.DataFrame) -> int:
@@ -70,20 +61,13 @@ def nans (df: pd.DataFrame):
     return missing if len (missing) else "No nan 🥳"
 
 
-def show_some_unique_values (df : pd.DataFrame, n : int = 4, cols : str = 'all'):
-    if cols == 'all':
-        
-        for col in df.select_dtypes (include= 'all'):
-            print ('Col name:', col)
-            print ('No.of unique values:', df [col].nunique ())
-            print (f'First {n} unique values:', df [col].unique ().tolist () [:n])
-            print ('-' * 30, '\n')
-    else:
-        for col in df.select_dtypes (include= ''):
-            print ('Col name:', col)
-            print ('No.of unique values:', df [col].nunique ())
-            print (f'First {n} unique values:', df [col].unique ().tolist () [:n])
-            print ('-' * 30, '\n')
+def show_some_unique_values (df : pd.DataFrame, n : int = 4):
+    for col in df.select_dtypes (include= 'str').columns:
+        print ('Col name:', col)
+        print ('No.of unique values:', df [col].nunique ())
+        print (f'First {n} unique values:', df [col].unique ().tolist () [:n])
+        print ('-' * 30, '\n')
+
 
 def calc_lower_upper_bound (
         df : pd.DataFrame, col : str,
