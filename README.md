@@ -4,8 +4,12 @@
 
 **Created with the help of**
 
-[Ahmed Mohamed](https://github.com/ahmed4mohamed4) &
-[Sara Elsayed](https://github.com/Sara-e1sayed)
+[Ahmed Mohamed](https://github.com/ahmed4mohamed4) ·
+[Sara Elsayed](https://github.com/Sara-e1sayed) ·
+[Ahmed Hossam](https://github.com/ahmedh0ssam-ml) ·
+[Rofaida Badawy](https://github.com/rofaida-badawy) ·
+[Sara Fouda](https://github.com/Sarahfouda115) ·
+[Kareem Hesham](https://github.com/kareemhas16-sketch) 
 </div>
 
 <div align="center">
