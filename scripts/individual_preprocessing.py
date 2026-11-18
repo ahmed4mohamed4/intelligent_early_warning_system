@@ -62,7 +62,7 @@ def nans (df: pd.DataFrame):
 
 
 def show_some_unique_values (df : pd.DataFrame, n : int = 4):
-    for col in df.select_dtypes (include= 'str').columns:
+    for col in df.columns:
         print ('Col name:', col)
         print ('Data Type:', df [col].dtype)
         print ('Mode:', df [col].mode () [0])
