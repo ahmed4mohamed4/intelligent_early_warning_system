@@ -64,6 +64,8 @@ def nans (df: pd.DataFrame):
 def show_some_unique_values (df : pd.DataFrame, n : int = 4):
     for col in df.select_dtypes (include= 'str').columns:
         print ('Col name:', col)
+        print ('Data Type:', df [col].dtype)
+        print ('Mode:', df [col].mode () [0])
         print ('No.of unique values:', df [col].nunique ())
         print (f'First {n} unique values:', df [col].unique ().tolist () [:n])
         print ('-' * 30, '\n')
