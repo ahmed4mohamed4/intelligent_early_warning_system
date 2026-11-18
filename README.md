@@ -4,17 +4,13 @@
 
 **Created with the help of**
 
-[Ahmed Mohamed](https://github.com/ahmed4mohamed4) ·
-[Sara Elsayed](https://github.com/Sara-e1sayed) ·
-[Ahmed Hossam](https://github.com/ahmedh0ssam-ml) ·
-[Rofaida Badawy](https://github.com/rofaida-badawy) ·
-[Sara Fouda](https://github.com/Sarahfouda115) ·
-[Kareem Hesham](https://github.com/kareemhas16-sketch) 
+[Ahmed Mohamed](https://github.com/ahmed4mohamed4) &
+[Sara Elsayed](https://github.com/Sara-e1sayed)
 </div>
 
 <div align="center">
     <img src= "./assets/images/image.jpeg"  alt= "image" width="300" height="300">
-    <img src="./assets//gif/2.gif" alt="gif" height="300" width= "300">
+    <img src="./assets/gif/2.gif" alt="gif" height="300" width= "300">
 </div>
 
 
@@ -24,30 +20,39 @@
 
 > Project Structure
 
-
 ```txt
-.
 ├── assets # Images - GIF - etc
+│   ├── gif
+│   │
+│   └── images
 │
 ├── data
 │
 ├── deployment
 │
-├── docs # Docs - Project Plan - KPIs - etc
+├── docs
+│   ├── project_planning_and_management
+│   │
+│   └── requirements_gathering
 │
-├── LICENSE # All rights reserved to the team members
+├── LICENSE
 │
 ├── models
 │
 ├── notebooks
+│   ├── hosp_data
+│   │
+│   └── icu_data
 │
-├── ui # Design
+├── outputs
 │
 ├── README.md
 │
-└── requirements.txt
-
-
+├── requirements.txt
+│
+├── scripts
+│
+└── ui
 ```
 
 <br>
