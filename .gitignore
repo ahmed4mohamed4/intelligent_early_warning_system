@@ -11,6 +11,7 @@ PDFs
 data/*
 !data/.gitkeep
 !data/README.md
+dfs
 
 
 # Trained Models
