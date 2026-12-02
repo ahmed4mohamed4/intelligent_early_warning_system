@@ -7,5 +7,3 @@
 | 5 | Detect and handle outliers |
 | 6 | Target analysis |
 | 7 | Feature engineering and selection |
-| 8 | Data visualization |
-
