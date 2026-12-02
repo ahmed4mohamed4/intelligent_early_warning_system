@@ -8,4 +8,4 @@ This directory is reserved for the local storage of **MIMIC-IV v3.1**, a sensiti
 - **Official Source:** https://physionet.org/content/mimiciv/3.1/
 - **Documentation:** https://mimic.mit.edu/
 
-**No dataset files are included in this repository.**
+No dataset files are included in this repository.
