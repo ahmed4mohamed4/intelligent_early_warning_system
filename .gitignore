@@ -43,3 +43,6 @@ backup
 .tmp
 etc
 test
+.agents
+.aws
+.codex
