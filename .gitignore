@@ -27,6 +27,9 @@ dfs
 *.onnx
 *.safetensors
 *.ckpt
+models/saved_models/model_1/xgboost_best.json
+models/saved_models/model_1/pipeline_report.json
+
 
 # Model checkpoints
 **/checkpoints/
