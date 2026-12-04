@@ -1,0 +1,330 @@
+{
+  "limits": {
+    "chart_220210_mean": [
+      0,
+      100,
+      "metadata"
+    ],
+    "chart_220181_mean": [
+      10,
+      250,
+      "metadata"
+    ],
+    "chart_220179_mean": [
+      20,
+      300,
+      "metadata"
+    ],
+    "chart_220277_mean": [
+      30,
+      100,
+      "metadata"
+    ],
+    "chart_220045_mean": [
+      20,
+      300,
+      "metadata"
+    ],
+    "lab_50804_mean": [
+      8.0,
+      51.0,
+      "percentile"
+    ],
+    "lab_50802_mean": [
+      -21.0,
+      20.0,
+      "percentile"
+    ],
+    "lab_50821_mean": [
+      19.0,
+      486.0,
+      "percentile"
+    ],
+    "lab_50820_mean": [
+      7.02,
+      7.57,
+      "percentile"
+    ],
+    "lab_50813_mean": [
+      0.5,
+      16.8,
+      "percentile"
+    ],
+    "lab_50931_mean": [
+      43.0,
+      541.0,
+      "percentile"
+    ],
+    "lab_50960_mean": [
+      1.1,
+      4.4,
+      "percentile"
+    ],
+    "lab_50970_mean": [
+      0.9,
+      11.2,
+      "percentile"
+    ],
+    "lab_50893_mean": [
+      5.7,
+      12.0,
+      "percentile"
+    ],
+    "lab_50868_mean": [
+      5.0,
+      36.0,
+      "percentile"
+    ],
+    "lab_50971_mean": [
+      2.6,
+      7.3,
+      "percentile"
+    ],
+    "hours_hosp_to_icu": [
+      0.0,
+      2297.133333333333,
+      "percentile"
+    ],
+    "out_226559_ml": [
+      0.0,
+      1000.0,
+      "percentile"
+    ],
+    "chart_225668_mean": [
+      0.5,
+      17.0,
+      "percentile"
+    ],
+    "chart_225664_mean": [
+      54.0,
+      448.0,
+      "percentile"
+    ],
+    "chart_226531_mean": [
+      59.5,
+      495.0,
+      "percentile"
+    ],
+    "chart_227467_mean": [
+      0.9,
+      8.4,
+      "percentile"
+    ],
+    "chart_227466_mean": [
+      19.1,
+      150.0,
+      "percentile"
+    ],
+    "chart_227465_mean": [
+      9.5,
+      88.1,
+      "percentile"
+    ],
+    "chart_220615_mean": [
+      0.2,
+      14.0,
+      "percentile"
+    ],
+    "chart_225624_mean": [
+      2.0,
+      160.0,
+      "percentile"
+    ],
+    "chart_220635_mean": [
+      1.1,
+      4.4,
+      "percentile"
+    ],
+    "chart_220621_mean": [
+      42.0,
+      543.5,
+      "percentile"
+    ],
+    "chart_223761_mean": [
+      90,
+      108,
+      "percentile"
+    ],
+    "chart_225677_mean": [
+      0.9,
+      11.3,
+      "percentile"
+    ],
+    "chart_220546_mean": [
+      0.2,
+      90.3,
+      "percentile"
+    ],
+    "chart_220602_mean": [
+      79.0,
+      130.0,
+      "percentile"
+    ],
+    "chart_225625_mean": [
+      5.7,
+      12.1,
+      "percentile"
+    ],
+    "chart_220645_mean": [
+      116.0,
+      163.0,
+      "percentile"
+    ],
+    "chart_227457_mean": [
+      10.0,
+      850.0,
+      "percentile"
+    ],
+    "chart_227443_mean": [
+      7.0,
+      44.0,
+      "percentile"
+    ],
+    "chart_227073_mean": [
+      4.0,
+      36.0,
+      "percentile"
+    ],
+    "chart_227442_mean": [
+      2.6,
+      7.3,
+      "percentile"
+    ],
+    "chart_220180_mean": [
+      21.0,
+      136.0,
+      "percentile"
+    ],
+    "chart_220545_mean": [
+      16.9,
+      53.2,
+      "percentile"
+    ],
+    "chart_220228_mean": [
+      5.5,
+      17.3,
+      "percentile"
+    ],
+    "lab_50818_mean": [
+      19.0,
+      98.0,
+      "percentile"
+    ],
+    "lab_50912_mean": [
+      0.2,
+      13.9,
+      "percentile"
+    ],
+    "lab_51301_mean": [
+      0.2,
+      89.6,
+      "percentile"
+    ],
+    "lab_50902_mean": [
+      79.0,
+      130.0,
+      "percentile"
+    ],
+    "lab_51277_mean": [
+      11.4,
+      28.0,
+      "percentile"
+    ],
+    "lab_51250_mean": [
+      64.0,
+      120.0,
+      "percentile"
+    ],
+    "lab_51248_mean": [
+      19.1,
+      39.7,
+      "percentile"
+    ],
+    "lab_51249_mean": [
+      26.9,
+      37.8,
+      "percentile"
+    ],
+    "lab_51279_mean": [
+      1.74,
+      6.09,
+      "percentile"
+    ],
+    "lab_51222_mean": [
+      5.5,
+      17.3,
+      "percentile"
+    ],
+    "lab_51221_mean": [
+      16.9,
+      53.3,
+      "percentile"
+    ],
+    "lab_51265_mean": [
+      10.0,
+      850.0,
+      "percentile"
+    ],
+    "lab_51237_mean": [
+      0.9,
+      8.1,
+      "percentile"
+    ]
+  },
+  "medians": {
+    "chart_220210_mean": 19.0,
+    "chart_220181_mean": 77.0,
+    "chart_220179_mean": 116.0,
+    "chart_220277_mean": 97.0,
+    "chart_220045_mean": 83.0,
+    "lab_50804_mean": 25.0,
+    "lab_50802_mean": 0.0,
+    "lab_50821_mean": 94.0,
+    "lab_50820_mean": 7.39,
+    "lab_50813_mean": 1.5,
+    "lab_50931_mean": 123.0,
+    "lab_50960_mean": 2.0,
+    "lab_50970_mean": 3.4,
+    "lab_50893_mean": 8.4,
+    "lab_50868_mean": 13.0,
+    "lab_50971_mean": 4.1,
+    "hours_hosp_to_icu": 2.4,
+    "out_226559_ml": 0.0,
+    "chart_225668_mean": 1.5,
+    "chart_225664_mean": 135.0,
+    "chart_226531_mean": 173.6,
+    "chart_227467_mean": 1.2,
+    "chart_227466_mean": 30.6,
+    "chart_227465_mean": 13.7,
+    "chart_220615_mean": 1.0,
+    "chart_225624_mean": 20.0,
+    "chart_220635_mean": 2.0,
+    "chart_220621_mean": 123.0,
+    "chart_223761_mean": 98.3,
+    "chart_225677_mean": 3.4,
+    "chart_220546_mean": 10.5,
+    "chart_220602_mean": 104.0,
+    "chart_225625_mean": 8.4,
+    "chart_220645_mean": 139.0,
+    "chart_227457_mean": 183.0,
+    "chart_227443_mean": 23.0,
+    "chart_227073_mean": 13.0,
+    "chart_227442_mean": 4.1,
+    "chart_220180_mean": 64.0,
+    "chart_220545_mean": 30.7,
+    "chart_220228_mean": 10.1,
+    "lab_50818_mean": 40.0,
+    "lab_50912_mean": 1.0,
+    "lab_51301_mean": 10.5,
+    "lab_50902_mean": 104.0,
+    "lab_51277_mean": 14.8,
+    "lab_51250_mean": 91.0,
+    "lab_51248_mean": 30.1,
+    "lab_51249_mean": 32.9,
+    "lab_51279_mean": 3.4,
+    "lab_51222_mean": 10.1,
+    "lab_51221_mean": 30.7,
+    "lab_51265_mean": 183.0,
+    "lab_51237_mean": 1.2
+  }
+}

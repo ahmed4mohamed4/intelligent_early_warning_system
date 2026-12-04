@@ -1,0 +1,123 @@
+{
+  "target_definition": "OR of y_hypo_6h, y_pressor_6h, y_vent_6h, y_aki_6h, restricted to valid_6h=1; the saved labels represent new events in the next six hours.",
+  "already_bad_state": "Rows with any current state_* are retained. Component y_*_6h labels count new events among patients eligible for that event (at_risk_*); the label parquet audit confirms positives have matching prospective labels. Current state and risk columns are excluded from X.",
+  "leakage_columns_removed": [
+    "at_risk_aki",
+    "at_risk_hypo",
+    "at_risk_pressor",
+    "at_risk_vent",
+    "chart_discharge_needs_mean_measured",
+    "death_28d",
+    "death_48h",
+    "death_7d",
+    "hosp_death",
+    "icu_death",
+    "icu_los_hours",
+    "patient_icu_count",
+    "post_icu_death",
+    "readmit_30d",
+    "readmit_eligible",
+    "readmit_same_hadm",
+    "state_aki",
+    "state_hypo",
+    "state_pressor",
+    "state_vent",
+    "y_aki_6h",
+    "y_hypo_6h",
+    "y_pressor_6h",
+    "y_vent_6h"
+  ],
+  "leakage_columns_removed_count": 24,
+  "preprocessing_drops": {
+    "notebook_saved_drop_columns": 323,
+    "feature_selection_drop_columns": 165,
+    "combined_unique_preprocessing_drops": 488
+  },
+  "encoding_table": [
+    {
+      "column": "first_careunit",
+      "dtype": "VARCHAR",
+      "n_unique": 17,
+      "chosen_encoding": "frequency",
+      "why": "nominal low/medium cardinality; one output column, no target leakage"
+    },
+    {
+      "column": "gender",
+      "dtype": "VARCHAR",
+      "n_unique": 2,
+      "chosen_encoding": "binary 0/1",
+      "why": "two observed train classes; one output column"
+    },
+    {
+      "column": "admission_type",
+      "dtype": "VARCHAR",
+      "n_unique": 9,
+      "chosen_encoding": "frequency",
+      "why": "nominal low/medium cardinality; one output column, no target leakage"
+    },
+    {
+      "column": "admission_location",
+      "dtype": "VARCHAR",
+      "n_unique": 11,
+      "chosen_encoding": "frequency",
+      "why": "nominal low/medium cardinality; one output column, no target leakage"
+    },
+    {
+      "column": "insurance",
+      "dtype": "VARCHAR",
+      "n_unique": 6,
+      "chosen_encoding": "frequency",
+      "why": "nominal low/medium cardinality; one output column, no target leakage"
+    },
+    {
+      "column": "language",
+      "dtype": "VARCHAR",
+      "n_unique": 26,
+      "chosen_encoding": "frequency",
+      "why": "nominal low/medium cardinality; one output column, no target leakage"
+    },
+    {
+      "column": "marital_status",
+      "dtype": "VARCHAR",
+      "n_unique": 5,
+      "chosen_encoding": "frequency",
+      "why": "nominal low/medium cardinality; one output column, no target leakage"
+    },
+    {
+      "column": "race",
+      "dtype": "VARCHAR",
+      "n_unique": 33,
+      "chosen_encoding": "excluded",
+      "why": "race/ethnicity flagged; excluded pending user approval"
+    }
+  ],
+  "splits": {
+    "train": {
+      "rows": 3120131,
+      "positive_rate": 0.09895417852647853,
+      "shape_X": [
+        3120131,
+        421
+      ]
+    },
+    "test": {
+      "rows": 793453,
+      "positive_rate": 0.10021387530200276,
+      "shape_X": [
+        793453,
+        421
+      ]
+    }
+  },
+  "features": 421,
+  "subject_split": {
+    "train_subjects": 52006,
+    "test_subjects": 12990,
+    "overlap": 0
+  },
+  "total_rows_after_validity_filter": 3913584,
+  "overall": {
+    "rows": 3913584,
+    "positive_rate": 0.09920957362867387
+  }
+}
