@@ -14,23 +14,8 @@ data/*
 dfs
 
 
-# Trained Models
-
-*.pkl
-*.pickle
-*.joblib
-*.pt
-*.pth
-*.h5
-*.hdf5
-*.keras
-*.onnx
-*.safetensors
-*.ckpt
-models/saved_models/model_1/xgboost_best.json
-models/saved_models/model_1/pipeline_report.json
-models/saved_models/model_1
 outputs/model_1_synthetic_ui_test.csv
+
 
 
 # Model checkpoints
