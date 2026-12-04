@@ -28,7 +28,7 @@ keep.md
 __pycache__
 
 
-
+outputs/samples
 backup
 .tmp
 etc
