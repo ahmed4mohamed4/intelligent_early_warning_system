@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8fa"><title>CareSignal | Patient Deterioration</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">✚</span><span><b>CareSignal</b><small>Clinical intelligence</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <nav><a class="nav-item active" href="#overview"><span>▦</span>Dashboard</a><a class="nav-item" href="#single"><span>＋</span>Patient Prediction</a><a class="nav-item" href="#batch"><span>⇧</span>Batch CSV Prediction</a><a class="nav-item" href="#model-info"><span>◉</span>Model Information</a><a class="nav-item" href="#about"><span>ⓘ</span>About</a></nav>
+    <div class="side-foot"><span class="status-dot"></span><span>Model service<br><b id="sideStatus">Checking…</b></span></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="crumb">Workspace <span>/</span> Dashboard</div></header>
+    <section class="page" id="overview">
+      <div class="welcome"><div><div class="eyebrow">MODEL 1 · EMERGENCY DECISION SUPPORT</div><h1>Patient Deterioration Prediction</h1><p>Review an individual patient observation or evaluate a prepared batch of hourly records.</p></div><div class="available"><span class="status-dot"></span><span id="modelStatus">Checking model</span></div></div>
+      <div class="hero-card"><div><div class="hero-kicker">PREDICTION HORIZON</div><div class="hero-title">Next 6 Hours</div><p>Estimates whether the observation is associated with a new deterioration event in the next six hours.</p></div><div class="hero-icon">⌁</div></div>
+      <div class="notice"><span class="notice-icon">i</span><span id="contractText">Model inputs must follow the saved Model 1 hourly feature schema. Loading schema…</span><a href="/api/template.csv" class="text-link">Download CSV template ↗</a></div>
+      <div class="section-heading"><div><div class="eyebrow">PREDICTION WORKSPACE</div><h2>Choose a workflow</h2></div><span class="muted">One model · two ways to predict</span></div>
+      <div class="mode-grid"><a href="#single" class="mode-card"><div class="mode-icon teal">＋</div><div class="mode-title">Single patient prediction</div><p>Enter one prepared hourly observation and review the model output.</p><span class="card-link">Open patient form <b>→</b></span></a><a href="#batch" class="mode-card"><div class="mode-icon blue">⇧</div><div class="mode-title">Batch CSV prediction</div><p>Upload a schema-aligned file and download predictions alongside your input rows.</p><span class="card-link">Open batch upload <b>→</b></span></a></div>
+      <section class="panel" id="single"><div class="panel-head"><div><div class="eyebrow">PATIENT PREDICTION</div><h2>Single patient observation</h2><p>Numeric fields start with saved training medians and supported categories with their most frequent saved value. Replace defaults with the patient's actual observation.</p></div><button class="button secondary" id="resetForm" type="button">Reset fields</button></div>
+        <div class="field-toolbar"><span id="featureCount" class="muted">Loading feature schema…</span><span class="muted">Click a section arrow to expand or collapse it</span></div><form id="patientForm"><div id="featureSections" class="feature-sections"></div><div class="form-actions"><span class="muted">Defaults are loaded from saved preprocessing artifacts. You can predict without filling every field.</span><button class="button primary" type="submit" id="predictButton">Run prediction <span>→</span></button></div></form><div id="singleError" class="error-box hidden"></div><div id="singleResult" class="result-card hidden"></div>
+      </section>
+      <section class="panel" id="batch"><div class="panel-head"><div><div class="eyebrow">BATCH PREDICTION</div><h2>Upload patient observations</h2><p>Each row must represent one prepared hourly feature row matching the template.</p></div><a class="button secondary" href="/api/template.csv">Download template ↓</a></div>
+        <div class="dropzone" id="dropzone"><input id="csvFile" type="file" accept=".csv,text/csv" hidden><div class="upload-icon">⇧</div><b>Drag your CSV here, or <button type="button" class="inline-link" id="browseFile">browse files</button></b><span>CSV only · Maximum 20 MB and 10,000 rows</span></div><div id="fileInfo" class="file-info hidden"></div><div class="batch-actions"><span id="batchMessage" class="muted">No file selected</span><button class="button primary" id="uploadButton" disabled>Run batch prediction <span>→</span></button></div><div id="batchError" class="error-box hidden"></div><div id="batchResults" class="hidden"></div>
+      </section>
+      <section class="panel info-panel" id="model-info"><div class="eyebrow">MODEL INFORMATION</div><h2>About this model</h2><div class="info-grid"><div><span>Model</span><b>Model 1 · XGBoost binary classifier</b></div><div><span>Outcome</span><b>New deterioration event within 6 hours</b></div><div><span>Class mapping</span><b>0 · No event &nbsp;&nbsp; 1 · Event</b></div><div><span>Class decision</span><b>Notebook evaluation threshold · probability ≥ 0.5</b></div></div><p class="muted">The target is the OR of new hypotension, vasopressor, ventilation, or AKI event labels over the next six hours, restricted to valid prediction windows. Probability is the model’s binary logistic output, not a calibrated clinical risk estimate.</p></section>
+      <section class="panel info-panel" id="about"><div class="eyebrow">ABOUT CARESIGNAL</div><h2>Research decision support</h2><p id="disclaimer"></p></section>
+      <footer>CareSignal · Research prototype <span>Predictions require professional clinical interpretation.</span></footer>
+    </section>
+  </main>
+  <script src="/static/js/app.js" defer></script>
+</body></html>
