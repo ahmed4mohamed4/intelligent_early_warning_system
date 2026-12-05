@@ -16,7 +16,8 @@ dfs
 
 outputs/model_1_synthetic_ui_test.csv
 
-
+# Models
+models/
 
 # Model checkpoints
 **/checkpoints/
