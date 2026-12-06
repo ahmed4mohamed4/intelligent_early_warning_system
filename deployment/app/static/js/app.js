@@ -1,4 +1,8 @@
 const state={schema:null,file:null,rows:[]};
+const themeToggle=document.querySelector('#themeToggle');
+function setTheme(theme){const dark=theme==='dark';document.documentElement.dataset.theme=dark?'dark':'light';themeToggle.setAttribute('aria-pressed',String(dark));themeToggle.setAttribute('aria-label',`Switch to ${dark?'light':'dark'} theme`);themeToggle.querySelector('.theme-icon').textContent=dark?'☀':'☾';themeToggle.querySelector('.theme-label').textContent=dark?'Light theme':'Dark theme';document.querySelector('meta[name=theme-color]').content=dark?'#101a20':'#f5f8fa';}
+setTheme(localStorage.getItem('caresignal-theme')||'light');
+themeToggle.addEventListener('click',()=>{const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';setTheme(theme);localStorage.setItem('caresignal-theme',theme)});
 const $=s=>document.querySelector(s);
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function showError(el,message){el.textContent=message;el.classList.remove('hidden')}
