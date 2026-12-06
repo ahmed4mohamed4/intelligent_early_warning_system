@@ -15,7 +15,8 @@ dfs
 
 
 outputs/model_1_synthetic_ui_test.csv
-models/
+models/*
+!models/.gitkeep
 
 # Model checkpoints
 **/checkpoints/
